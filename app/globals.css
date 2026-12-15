@@ -127,8 +127,11 @@ button, input, textarea { font: inherit; }
 .aside-mark { font-family: var(--font-sans), Arial, sans-serif; font-size: 26px; color: #806b87; }
 .enquiry-form { display: flex; flex-direction: column; align-items: stretch; }
 .enquiry-form label { color: var(--plum); font-size: 11px; font-weight: 560; margin: 0 0 7px; }
-.enquiry-form input, .enquiry-form textarea { width: 100%; border: 0; border-bottom: 1px solid #bfb3c3; border-radius: 0; background: transparent; color: var(--ink); padding: 9px 0 12px; margin: 0 0 23px; font-size: 12px; outline: none; resize: vertical; }
-.enquiry-form input:focus, .enquiry-form textarea:focus { border-color: var(--plum); box-shadow: 0 1px 0 var(--plum); }
+.enquiry-form input, .enquiry-form select, .enquiry-form textarea { width: 100%; border: 0; border-bottom: 1px solid #bfb3c3; border-radius: 0; background: transparent; color: var(--ink); padding: 9px 0 12px; margin: 0 0 23px; font-size: 12px; outline: none; resize: vertical; }
+.enquiry-form select { cursor: pointer; }
+.enquiry-form input:focus, .enquiry-form select:focus, .enquiry-form textarea:focus { border-color: var(--plum); box-shadow: 0 1px 0 var(--plum); }
+.contact-email { display: inline-block; margin-top: 8px; color: var(--plum); text-decoration: underline; text-decoration-color: #9c89a3; text-underline-offset: 4px; font-size: 13px; font-weight: 560; }
+.contact-email:hover { text-decoration-color: var(--plum); }
 .enquiry-form input::placeholder, .enquiry-form textarea::placeholder { color: #877e89; }
 .submit-button { align-self: flex-start; min-width: 205px; background: var(--plum); color: white; }
 .submit-button:hover { background: #513d57; }
