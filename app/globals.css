@@ -125,6 +125,7 @@ button, input, textarea { font: inherit; }
 .contact-copy > p { max-width: 390px; color: #665d68; font-size: 13px; line-height: 1.75; margin: 18px 0 0; }
 .contact-aside { display: flex; gap: 13px; align-items: center; margin-top: 48px; color: #756b77; font-family: var(--font-serif), Georgia, serif; font-size: 15px; line-height: 1.45; }
 .aside-mark { font-family: var(--font-sans), Arial, sans-serif; font-size: 26px; color: #806b87; }
+.enquiry-wrap { display: flex; flex-direction: column; }
 .enquiry-form { display: flex; flex-direction: column; align-items: stretch; }
 .enquiry-form label { color: var(--plum); font-size: 11px; font-weight: 560; margin: 0 0 7px; }
 .enquiry-form input, .enquiry-form select, .enquiry-form textarea { width: 100%; border: 0; border-bottom: 1px solid #bfb3c3; border-radius: 0; background: transparent; color: var(--ink); padding: 9px 0 12px; margin: 0 0 23px; font-size: 12px; outline: none; resize: vertical; }
