@@ -14,8 +14,8 @@ Small businesses often have to work around an unclear online presence, scattered
 
 ## Project links
 
+- [Live website](https://tidyloom-digital.vercel.app)
 - [Tidyloom Digital project in v0](https://v0.app/mharis2008/chat/vTTvnkPCAN5)
-- Live website: deployment URL to be added
 
 ## Built with
 
